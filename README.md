@@ -2,7 +2,7 @@
 
 I'm Michael, a computational biologist. This means that I'm using computers and code to analyze biological data, often in collaboration with experimental scientists. I'm working on how cancer cells overcome their growth limitations and how we can use that to help patients. Here you can find some of the work I did, and more general purpose tools I wrote for anyone to use. Please reach out if you want to collaborate!
     
-<details><summary><b>This is what I do for research 👨‍🔬 (<a href=https://scholar.google.com/citations?user=z6mKdjAAAAAJ&hl=en>full list 🔗</a>)</b></summary>
+<details open><summary><b>This is what I do for research 👨‍🔬 (<a href=https://scholar.google.com/citations?user=z6mKdjAAAAAJ&hl=en>full list 🔗</a>)</b></summary>
 
 | | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;article&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 :- | :-: | :-:
@@ -13,7 +13,7 @@ I'm Michael, a computational biologist. This means that I'm using computers and 
   
 </details>
 
-<details><summary><b>Here are some of my open source contributions 🔠 (<a href=https://github.com/mschubert?tab=repositories>full list 🔗</a>)</b></summary>
+<details open><summary><b>Here are some of my open source contributions 💻 (<a href=https://github.com/mschubert?tab=repositories>full list 🔗</a>)</b></summary>
 
 | | | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 :-: | :- | :-: | :-:
