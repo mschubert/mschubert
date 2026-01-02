@@ -13,7 +13,7 @@ I'm Michael, a computational biologist. This means that I'm using computers and 
   
 </details>
 
-<details open><summary><b>Here are some of my open source contributions 💻 (<a href=https://github.com/mschubert?tab=repositories>full list 🔗</a>)</b></summary>
+<details open><summary><b>Here are some of my open source contributions 👨‍💻 (<a href=https://github.com/mschubert?tab=repositories>full list 🔗</a>)</b></summary>
 
 | | | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 :-: | :- | :-: | :-:
